@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-27T13:45:33.053Z",
+  "syncedAt": "2026-12-28T14:43:02.971Z",
   "channels": [
     {
       "id": "youtube",
@@ -9,12 +9,12 @@
       "viewAll": "https://www.youtube.com/@theplainscript",
       "items": [
         {
-          "title": "Meet Ajay: 11+ Yrs Software Engineer | Frontend, System Design &amp; AI 🚀 #shorts",
+          "title": "Next.js 16.5 Adds Go Support! route.go, proxy.go Explained 🚀 #shorts #nextjs",
           "meta": "Dec 2026"
         },
         {
-          "title": "Cloud Inventory Management System",
-          "meta": "Jan 2019"
+          "title": "Meet Ajay: 11+ Yrs Software Engineer | Frontend, System Design &amp; AI 🚀 #shorts",
+          "meta": "Dec 2026"
         }
       ]
     },
