@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T14:43:02.971Z",
+  "syncedAt": "2026-12-29T13:49:13.144Z",
   "channels": [
     {
       "id": "youtube",
@@ -9,11 +9,11 @@
       "viewAll": "https://www.youtube.com/@theplainscript",
       "items": [
         {
-          "title": "Next.js 16.5 Adds Go Support! route.go, proxy.go Explained 🚀 #shorts #nextjs",
+          "title": "EP 02 · Offset vs Cursor Pagination Explained! System Design Interview 🔥 #shorts #systemdesign",
           "meta": "Dec 2026"
         },
         {
-          "title": "Meet Ajay: 11+ Yrs Software Engineer | Frontend, System Design &amp; AI 🚀 #shorts",
+          "title": "Next.js 16.5 Adds Go Support! route.go, proxy.go Explained 🚀 #shorts #nextjs",
           "meta": "Dec 2026"
         }
       ]
