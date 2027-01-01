@@ -1,6 +1,6 @@
 {
-  "refreshedAt": "2027-01-01T13:53:07.385Z",
+  "refreshedAt": "2027-01-01T22:25:42.201Z",
   "source": "src/features/journey/data/journey.seed.json",
   "roleCount": 4,
-  "monthlyRefresh": false
+  "monthlyRefresh": true
 }
