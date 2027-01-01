@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T13:21:40.463Z",
+  "syncedAt": "2027-01-01T13:53:07.420Z",
   "channels": [
     {
       "id": "youtube",
@@ -107,19 +107,19 @@
       "viewAll": "https://theplainscript.medium.com/",
       "items": [
         {
+          "title": "Frontend Engineer to Product Exp Engineer in 2026 (Fact-Checked)",
+          "meta": "Dec 31, 2026",
+          "href": "https://theplainscript.medium.com/frontend-engineer-to-product-experience-engineer-in-2026-fact-checked-e64fa53e9a9b"
+        },
+        {
+          "title": "Git Branching vs. Git Worktree: Stop Stashing Your Afternoon Away",
+          "meta": "Dec 31, 2026",
+          "href": "https://theplainscript.medium.com/git-branching-vs-git-worktree-stop-stashing-your-afternoon-away-008091a736e5"
+        },
+        {
           "title": "Series #6: Secure Edge Configuration Delivery & Caching StrategiesSeries",
           "meta": "Jul 27, 2026",
           "href": "https://theplainscript.medium.com/series-6-secure-edge-configuration-delivery-caching-strategiesseries-eac09f2c3c61"
-        },
-        {
-          "title": "Series #5: Enterprise Schema Validation with TypeScript & Zod",
-          "meta": "Jul 15, 2026",
-          "href": "https://theplainscript.medium.com/series-5-enterprise-schema-validation-with-typescript-zod-0d3d7d64e532"
-        },
-        {
-          "title": "Series #4: Tenant-Aware Dynamic Routing Without Hardcoding",
-          "meta": "Jul 14, 2026",
-          "href": "https://theplainscript.medium.com/series-4-tenant-aware-dynamic-routing-without-hardcoding-c6206642c8f1"
         }
       ]
     }

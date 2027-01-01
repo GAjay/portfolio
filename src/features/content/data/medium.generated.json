@@ -1,5 +1,15 @@
 [
   {
+    "title": "Frontend Engineer to Product Exp Engineer in 2026 (Fact-Checked)",
+    "meta": "Dec 31, 2026",
+    "href": "https://theplainscript.medium.com/frontend-engineer-to-product-experience-engineer-in-2026-fact-checked-e64fa53e9a9b"
+  },
+  {
+    "title": "Git Branching vs. Git Worktree: Stop Stashing Your Afternoon Away",
+    "meta": "Dec 31, 2026",
+    "href": "https://theplainscript.medium.com/git-branching-vs-git-worktree-stop-stashing-your-afternoon-away-008091a736e5"
+  },
+  {
     "title": "Series #6: Secure Edge Configuration Delivery & Caching StrategiesSeries",
     "meta": "Jul 27, 2026",
     "href": "https://theplainscript.medium.com/series-6-secure-edge-configuration-delivery-caching-strategiesseries-eac09f2c3c61"
@@ -18,15 +28,5 @@
     "title": "Series #3: Designing a Runtime Component Registry",
     "meta": "Jul 13, 2026",
     "href": "https://theplainscript.medium.com/series-3-designing-a-runtime-component-registry-e4349ac0e279"
-  },
-  {
-    "title": "Series #2: Config-Driven UI — Rendering Complex Screens from JSON",
-    "meta": "Jul 12, 2026",
-    "href": "https://theplainscript.medium.com/series-2-config-driven-ui-rendering-complex-screens-from-json-3005867c0f6e"
-  },
-  {
-    "title": "Frontend Multi-Tenant UI Architecture in 2026: Building One React Application for Thousands of…",
-    "meta": "Jul 10, 2026",
-    "href": "https://theplainscript.medium.com/frontend-multi-tenant-ui-architecture-in-2026-building-one-react-application-for-thousands-of-6cb7e1066362"
   }
 ]
